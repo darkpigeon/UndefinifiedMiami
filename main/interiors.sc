@@ -2993,7 +2993,8 @@ populate_malibu:
 			ENDWHILE
 
 			
-			WHILE counter_dancers < 26
+			// PSP: 12 dancers instead of 25 (was < 26), to keep the club playable on the PSP
+			WHILE counter_dancers < 13
 				WAIT 0
 				GOSUB dance_floor_boogey
 				
@@ -3333,19 +3334,20 @@ populate_malibu:
 			DELETE_CHAR dancer_10
 			DELETE_CHAR dancer_11
 			DELETE_CHAR dancer_12
-			DELETE_CHAR dancer_13
-			DELETE_CHAR dancer_14
-			DELETE_CHAR dancer_15
-			DELETE_CHAR dancer_16
-			DELETE_CHAR dancer_17
-			DELETE_CHAR dancer_18
-			DELETE_CHAR dancer_19
-			DELETE_CHAR dancer_20
-			DELETE_CHAR dancer_21
-			DELETE_CHAR dancer_22
-			DELETE_CHAR dancer_23
-			DELETE_CHAR dancer_24
-			DELETE_CHAR dancer_25
+			// PSP: dancers 13-25 are no longer created
+			//DELETE_CHAR dancer_13
+			//DELETE_CHAR dancer_14
+			//DELETE_CHAR dancer_15
+			//DELETE_CHAR dancer_16
+			//DELETE_CHAR dancer_17
+			//DELETE_CHAR dancer_18
+			//DELETE_CHAR dancer_19
+			//DELETE_CHAR dancer_20
+			//DELETE_CHAR dancer_21
+			//DELETE_CHAR dancer_22
+			//DELETE_CHAR dancer_23
+			//DELETE_CHAR dancer_24
+			//DELETE_CHAR dancer_25
 			DELETE_CHAR dancer_26
 			DELETE_CHAR dancer_27
 			DELETE_CHAR dancer_28
