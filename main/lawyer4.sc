@@ -548,6 +548,20 @@ SET_CHAR_PERSONALITY rioter16 PEDSTAT_TOUGH_GUY
 SET_CHAR_ONLY_DAMAGED_BY_PLAYER rioter16 TRUE
 SET_CHAR_WAIT_STATE rioter16 WAITSTATE_RIOT 99999999
 
+// PSP: 16 rioters instead of 21. Rioters 17-21 aren't created: their handles
+// point at no one and they count as already dead, so the riot doesn't start
+// early and no one else is touched by the checks below
+rioter17 = -1
+rioter18 = -1
+rioter19 = -1
+rioter20 = -1
+rioter21 = -1
+dead_rioter17 = 1
+dead_rioter18 = 1
+dead_rioter19 = 1
+dead_rioter20 = 1
+dead_rioter21 = 1
+/*
 CREATE_CHAR PEDTYPE_CIVMALE SPECIAL04 291.0 -320.0 10.9 rioter17
 CLEAR_CHAR_THREAT_SEARCH rioter17
 SET_CHAR_PERSONALITY rioter17 PEDSTAT_TOUGH_GUY
@@ -582,6 +596,7 @@ SET_CHAR_PERSONALITY rioter21 PEDSTAT_TOUGH_GUY
 //SET_CHAR_HEADING rioter21 100.0
 SET_CHAR_ONLY_DAMAGED_BY_PLAYER rioter21 TRUE
 SET_CHAR_WAIT_STATE rioter21 WAITSTATE_RIOT 99999999
+*/
 
 CREATE_CHAR PEDTYPE_CIVFEMALE GDa 301.2 -311.5 10.9 securi_guard1
 CLEAR_CHAR_THREAT_SEARCH securi_guard1
